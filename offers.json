@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T15:18:15.323Z",
-  "count": 291,
+  "updatedAt": "2026-12-08T15:36:15.806Z",
+  "count": 285,
   "categories": 114,
   "localPages": 32,
   "fallbackPages": 35,
@@ -26,7 +26,7 @@
       "price": 1.69,
       "priceText": "1,69 €",
       "unit": "(1 l = 3.38 - 4.23)",
-      "discount": "2,10 €",
+      "discount": "1,80 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -236,18 +236,6 @@
     },
     {
       "query": "Kaffeebohnen",
-      "product": "Kaffeebohnen",
-      "brand": "MAGICO",
-      "retailer": "Penny",
-      "price": 8.99,
-      "priceText": "8,99 €",
-      "unit": "",
-      "discount": "1,00 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Kaffeebohnen",
       "product": "Caffè Crema Classico/Dolce/ Aroma/Espresso Cremoso",
       "brand": "Bellarom",
       "retailer": "Lidl",
@@ -272,36 +260,12 @@
     },
     {
       "query": "Filterkaffee",
-      "product": "Classico Filterkaffee ganze Bohnen",
-      "brand": "ILLY",
-      "retailer": "Kaufland",
-      "price": 6.99,
-      "priceText": "6,99 €",
-      "unit": "(1 kg = 27.96)",
-      "discount": "2,00 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Filterkaffee",
       "product": "Filterkaffee",
       "brand": "MAGICO",
       "retailer": "Penny",
       "price": 4.99,
       "priceText": "4,99 €",
       "unit": "(1 kg = 9.98)",
-      "discount": "0,50 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Filterkaffee",
-      "product": "Filter kaffee",
-      "brand": "MAGICO KAFFEE",
-      "retailer": "Penny",
-      "price": 4.99,
-      "priceText": "4,99 €",
-      "unit": "1 kg = 9.98",
       "discount": "0,50 €",
       "source": "kaufDA",
       "scope": "Deutschland"
@@ -355,18 +319,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Milch",
-      "product": "Genussvolle Kaffee-Milch",
-      "brand": "BÄRENMARKE",
-      "retailer": "Kaufland",
-      "price": 0.69,
-      "priceText": "0,69 €",
-      "unit": "(1 kg = 4.06)",
-      "discount": "0,76 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Butter",
       "product": "Irische Butter",
       "brand": "Kerrygold",
@@ -404,6 +356,18 @@
     },
     {
       "query": "Butter",
+      "product": "Butter",
+      "brand": "Landliebe",
+      "retailer": "Kaufland",
+      "price": 1.29,
+      "priceText": "1,29 €",
+      "unit": "(1 kg = 5.16)",
+      "discount": "1,70 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Butter",
       "product": "Meersalzbutter",
       "brand": "PRÉSIDENT",
       "retailer": "Lidl",
@@ -429,7 +393,7 @@
     {
       "query": "Margarine",
       "product": "Halbfettmargarine",
-      "brand": "Lätta",
+      "brand": "LÄTTA",
       "retailer": "Penny",
       "price": 0.99,
       "priceText": "0,99 €",
@@ -680,18 +644,6 @@
     },
     {
       "query": "Eier",
-      "product": "Frische Bio-Eier",
-      "brand": "K-BIO",
-      "retailer": "Kaufland",
-      "price": 2.69,
-      "priceText": "2,69 €",
-      "unit": "(je Ei = 0.45)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Eier",
       "product": "Frühstückseier",
       "brand": "LANDFREUDE",
       "retailer": "ALDI Nord",
@@ -847,30 +799,6 @@
       "scope": "Deutschland"
     },
     {
-      "query": "Mehl",
-      "product": "Roggenmehl",
-      "brand": "K-BIO",
-      "retailer": "Kaufland",
-      "price": 0.95,
-      "priceText": "0,95 €",
-      "unit": "",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Mehl",
-      "product": "Bio-Weizenmehl",
-      "brand": "K-BIO ORGANIC",
-      "retailer": "Kaufland",
-      "price": 0.85,
-      "priceText": "0,85 €",
-      "unit": "",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
       "query": "Zucker",
       "product": "Vanillin-Zucker",
       "brand": "Belbake",
@@ -890,18 +818,6 @@
       "price": 0.39,
       "priceText": "0,39 €",
       "unit": "(3.25 / kg)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Zucker",
-      "product": "Veganer Bio Mandeldrink ohne Zucker",
-      "brand": "VEMONDO",
-      "retailer": "Lidl",
-      "price": 1.35,
-      "priceText": "1,35 €",
-      "unit": "",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -1071,6 +987,18 @@
       "priceText": "1,49 €",
       "unit": "(kg = 0,99)",
       "discount": "1,00 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Kartoffeln",
+      "product": "Rosmarin Kartoffeln",
+      "brand": "Maggi",
+      "retailer": "EDEKA",
+      "price": 0.39,
+      "priceText": "0,39 €",
+      "unit": "",
+      "discount": "0,80 €",
       "source": "kaufDA",
       "scope": "Marl"
     },
@@ -1436,12 +1364,12 @@
     },
     {
       "query": "Bananen",
-      "product": "Baby Banane in Apfel",
-      "brand": "K-BIO ORGANIC",
-      "retailer": "Kaufland",
-      "price": 0.85,
-      "priceText": "0,85 €",
-      "unit": "(1 kg = 4.48)",
+      "product": "Bananen",
+      "brand": "Ohne Marke",
+      "retailer": "EDEKA",
+      "price": 1.49,
+      "priceText": "1,49 €",
+      "unit": "",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -2311,30 +2239,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Pizza",
-      "product": "Pizza Suprema",
-      "brand": "DR. OETKER",
-      "retailer": "Kaufland",
-      "price": 3.99,
-      "priceText": "3,99 €",
-      "unit": "(1 kg = 7.39 - 8.20)",
-      "discount": "1,50 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Pizza",
-      "product": "Pizza Amore Napoli Salame",
-      "brand": "Gustavo Gusto",
-      "retailer": "REWE",
-      "price": 2.99,
-      "priceText": "2,99 €",
-      "unit": "(1 kg = 9.49)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Pommes",
       "product": "Pommes Frites",
       "brand": "EDEKA Bio",
@@ -2707,18 +2611,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Shampoo",
-      "product": "Shampoo Kinder & Teenager Dream Wash Locken",
-      "brand": "BALI CURLS",
-      "retailer": "dm-drogerie markt",
-      "price": 6.95,
-      "priceText": "6,95 €",
-      "unit": "EUR 27,8 / 1,0 l",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Duschgel",
       "product": "3 in 1 Duschgel",
       "brand": "AXE",
@@ -2924,6 +2816,18 @@
     },
     {
       "query": "Nutella",
+      "product": "Nuss-Nugat-Creme",
+      "brand": "nutella",
+      "retailer": "EDEKA",
+      "price": 2.99,
+      "priceText": "2,99 €",
+      "unit": "Grundpreis 1 kg = 7,31",
+      "discount": "1,00 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Nutella",
       "product": "nutella",
       "brand": "nutella",
       "retailer": "EDEKA",
@@ -2943,30 +2847,6 @@
       "priceText": "2,99 €",
       "unit": "(1 kg = € 6.64)",
       "discount": "1,00 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Nutella",
-      "product": "Nussnougatcreme",
-      "brand": "Nutella",
-      "retailer": "Lidl",
-      "price": 7.49,
-      "priceText": "7,49 €",
-      "unit": "",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Nutella",
-      "product": "Nutella",
-      "brand": "Ferrero",
-      "retailer": "Lidl",
-      "price": 3.99,
-      "priceText": "3,99 €",
-      "unit": "1 kg = 7.98",
-      "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
     },
@@ -2991,6 +2871,54 @@
       "priceText": "1,89 €",
       "unit": "1kg = 24,55/21,00",
       "discount": "",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Senf",
+      "product": "Senf",
+      "brand": "WÜRZ & CO",
+      "retailer": "Penny",
+      "price": 0.59,
+      "priceText": "0,59 €",
+      "unit": "(1 l = 2.95)",
+      "discount": "0,10 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Senf",
+      "product": "Delikatess Senf",
+      "brand": "WÜRZ & CO",
+      "retailer": "Penny",
+      "price": 0.49,
+      "priceText": "0,49 €",
+      "unit": "(1 l = 1.96)",
+      "discount": "0,10 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Senf",
+      "product": "Delikatess Senf scharf",
+      "brand": "Kania",
+      "retailer": "Lidl",
+      "price": 0.59,
+      "priceText": "0,59 €",
+      "unit": "1 l = 2.95",
+      "discount": "0,10 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Senf",
+      "product": "Delikatess Senf im Glas",
+      "brand": "KANIA",
+      "retailer": "Lidl",
+      "price": 0.49,
+      "priceText": "0,49 €",
+      "unit": "1 l = 1.96",
+      "discount": "0,10 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -3284,6 +3212,18 @@
     },
     {
       "query": "Sahne",
+      "product": "Tortellini Käse-Sahne",
+      "brand": "Frosta",
+      "retailer": "EDEKA",
+      "price": 2.29,
+      "priceText": "2,29 €",
+      "unit": "Grundpreis 1 kg = 5,53/4,98",
+      "discount": "0,20 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Sahne",
       "product": "Kaffeesahne Kaffeesahne",
       "brand": "Milbona",
       "retailer": "Lidl",
@@ -3302,18 +3242,6 @@
       "price": 0.89,
       "priceText": "0,89 €",
       "unit": "1 kg = 4.45",
-      "discount": "0,10 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Sahne",
-      "product": "Haltbare Kochsahne",
-      "brand": "Milbona",
-      "retailer": "Lidl",
-      "price": 0.59,
-      "priceText": "0,59 €",
-      "unit": "1 kg = 2.95",
       "discount": "0,10 €",
       "source": "kaufDA",
       "scope": "Marl"
