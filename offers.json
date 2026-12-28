@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T11:17:45.989Z",
-  "count": 251,
+  "updatedAt": "2026-12-28T13:08:59.988Z",
+  "count": 250,
   "categories": 114,
   "localPages": 27,
   "fallbackPages": 34,
@@ -127,18 +127,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Kaffee",
-      "product": "Kaffeevollautomat EP1224/00 Series 1200",
-      "brand": "PHILIPS",
-      "retailer": "Netto Marken-Discount",
-      "price": 224.99,
-      "priceText": "224,99 €",
-      "unit": "",
-      "discount": "174,01 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Kaffeebohnen",
       "product": "Caffè Crema/ Espresso Forte/Minges Cafe",
       "brand": "Käfer",
@@ -254,18 +242,6 @@
       "price": 0.99,
       "priceText": "0,99 €",
       "unit": "XTRA: (1 l = 12.38)",
-      "discount": "1,20 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Butter",
-      "product": "mit Butter XXL Ungesalzen",
-      "brand": "Rama",
-      "retailer": "ALDI Nord",
-      "price": 1.99,
-      "priceText": "1,99 €",
-      "unit": "(kg = 4.98)",
       "discount": "1,20 €",
       "source": "kaufDA",
       "scope": "Marl"
@@ -555,18 +531,6 @@
       "priceText": "2,79 €",
       "unit": "1 kg = 9.96",
       "discount": "1,20 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Toast",
-      "product": "Croissant Toast",
-      "brand": "SMASHED",
-      "retailer": "Penny",
-      "price": 2.49,
-      "priceText": "2,49 €",
-      "unit": "(1 kg = 6.55)",
-      "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -1222,7 +1186,7 @@
       "query": "Orangen",
       "product": "Orangen",
       "brand": "EDEKA Bio",
-      "retailer": "EDEKA",
+      "retailer": "E center",
       "price": 1.79,
       "priceText": "1,79 €",
       "unit": "1kg = 1,79",
@@ -1640,24 +1604,24 @@
     },
     {
       "query": "Chips",
-      "product": "Crunchips",
-      "brand": "Lorenz",
-      "retailer": "Kaufland",
-      "price": 0.88,
-      "priceText": "0,88 €",
-      "unit": "(1 kg = 5.87)",
-      "discount": "1,11 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Chips",
       "product": "Chipsfrisch",
       "brand": "Funny-Frisch",
       "retailer": "EDEKA",
       "price": 0.88,
       "priceText": "0,88 €",
       "unit": "1 kg = 6,77/5,87",
+      "discount": "1,11 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Chips",
+      "product": "Crunchips",
+      "brand": "Lorenz",
+      "retailer": "Kaufland",
+      "price": 0.88,
+      "priceText": "0,88 €",
+      "unit": "(1 kg = 5.87)",
       "discount": "1,11 €",
       "source": "kaufDA",
       "scope": "Marl"
@@ -1760,6 +1724,18 @@
     },
     {
       "query": "Pizza",
+      "product": "Steinofen Pizza/ Flammkuchen Elsässer Art",
+      "brand": "Wagner",
+      "retailer": "Lidl",
+      "price": 2.99,
+      "priceText": "2,99 €",
+      "unit": "1 kg =4.67/4.98/4.27",
+      "discount": "1,99 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Pizza",
       "product": "Steinofenpizza",
       "brand": "GUSTAVO GUSTO",
       "retailer": "Lidl",
@@ -1790,6 +1766,18 @@
       "price": 3.99,
       "priceText": "3,99 €",
       "unit": "1 kg = 8.31",
+      "discount": "",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Pizza",
+      "product": "Vegane Steinofenpizza",
+      "brand": "VEMONDO",
+      "retailer": "Lidl",
+      "price": 1.61,
+      "priceText": "1,61 €",
+      "unit": "1 kg = 4.74/4.13",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -2048,7 +2036,7 @@
     },
     {
       "query": "Toilettenpapier",
-      "product": "Feuchtes Toilettenpapier",
+      "product": "feuchtes Toilettenpapier",
       "brand": "Tempo",
       "retailer": "REWE",
       "price": 1.29,
@@ -2313,11 +2301,11 @@
     {
       "query": "Duschgel",
       "product": "Duschgel",
-      "brand": "Axe",
+      "brand": "Fa",
       "retailer": "REWE",
-      "price": 2.22,
-      "priceText": "2,22 €",
-      "unit": "(1 l = 8.88)",
+      "price": 1.19,
+      "priceText": "1,19 €",
+      "unit": "(1 l = 4.76)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
@@ -2325,11 +2313,11 @@
     {
       "query": "Duschgel",
       "product": "Duschgel",
-      "brand": "Fa",
+      "brand": "Axe",
       "retailer": "REWE",
-      "price": 1.19,
-      "priceText": "1,19 €",
-      "unit": "(1 l = 4.76)",
+      "price": 2.22,
+      "priceText": "2,22 €",
+      "unit": "(1 l = 8.88)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
