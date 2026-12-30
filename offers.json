@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T12:35:22.269Z",
-  "count": 242,
+  "updatedAt": "2026-12-30T11:59:31.910Z",
+  "count": 239,
   "categories": 114,
   "localPages": 28,
-  "fallbackPages": 33,
+  "fallbackPages": 34,
   "location": "Marl, Nordrhein-Westfalen",
   "offers": [
     {
@@ -80,6 +80,18 @@
     },
     {
       "query": "Waschmittel",
+      "product": "Waschmittel",
+      "brand": "Lenor",
+      "retailer": "Lidl",
+      "price": 16.99,
+      "priceText": "16,99 €",
+      "unit": "1 WL = ab 0.17",
+      "discount": "7,00 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Waschmittel",
       "product": "Waschmittel Pulver, Gel oder Pods",
       "brand": "LENOR",
       "retailer": "Lidl",
@@ -99,18 +111,6 @@
       "priceText": "8,49 €",
       "unit": "(0.08 / WL)",
       "discount": "6,50 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Waschmittel",
-      "product": "Waschmittel",
-      "brand": "Persil",
-      "retailer": "Lidl",
-      "price": 16.99,
-      "priceText": "16,99 €",
-      "unit": "1WL=-.24/ -.22/-.29",
-      "discount": "6,00 €",
       "source": "kaufDA",
       "scope": "Marl"
     },
@@ -199,6 +199,18 @@
       "scope": "Marl"
     },
     {
+      "query": "Milch",
+      "product": "Frische Milch",
+      "brand": "BÄRENMARKE",
+      "retailer": "Lidl",
+      "price": 0.99,
+      "priceText": "0,99 €",
+      "unit": "",
+      "discount": "0,60 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
       "query": "Hafermilch",
       "product": "Hafer Barista",
       "brand": "Oatly",
@@ -214,7 +226,7 @@
       "query": "Butter",
       "product": "Butter",
       "brand": "Weihenstephan",
-      "retailer": "E center",
+      "retailer": "EDEKA",
       "price": 1.11,
       "priceText": "1,11 €",
       "unit": "(1 kg = € 4.44)",
@@ -226,23 +238,11 @@
       "query": "Butter",
       "product": "Butter",
       "brand": "Weihenstephan",
-      "retailer": "EDEKA",
+      "retailer": "E center",
       "price": 1.11,
       "priceText": "1,11 €",
       "unit": "(1 kg = € 4.44)",
       "discount": "1,88 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Butter",
-      "product": "Kaergarden Butter",
-      "brand": "Arla",
-      "retailer": "Lidl",
-      "price": 1.39,
-      "priceText": "1,39 €",
-      "unit": "1 kg = 5.56",
-      "discount": "1,60 €",
       "source": "kaufDA",
       "scope": "Marl"
     },
@@ -267,54 +267,6 @@
       "priceText": "1,49 €",
       "unit": "1L = 2,98",
       "discount": "0,80 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Joghurt",
-      "product": "Joghurt mit der Ecke",
-      "brand": "Müller",
-      "retailer": "Penny",
-      "price": 0.33,
-      "priceText": "0,33 €",
-      "unit": "(1 kg = 2.20)",
-      "discount": "0,56 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Joghurt",
-      "product": "Fruchtjoghurt",
-      "brand": "Der Große Bauer",
-      "retailer": "EDEKA",
-      "price": 0.44,
-      "priceText": "0,44 €",
-      "unit": "1 kg = 2,18/1,96",
-      "discount": "0,55 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Joghurt",
-      "product": "Rahmjoghurt",
-      "brand": "WEIHENSTEPHAN",
-      "retailer": "Kaufland",
-      "price": 0.49,
-      "priceText": "0,49 €",
-      "unit": "(1 kg = 3.27)",
-      "discount": "0,50 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Joghurt",
-      "product": "Joghurt Vanille",
-      "brand": "Landliebe",
-      "retailer": "ALDI Nord",
-      "price": 0.44,
-      "priceText": "0,44 €",
-      "unit": "(kg = 2.93)",
-      "discount": "0,41 €",
       "source": "kaufDA",
       "scope": "Marl"
     },
@@ -386,6 +338,18 @@
       "price": 1.49,
       "priceText": "1,49 €",
       "unit": "(1 kg = 6.48)",
+      "discount": "",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Quark",
+      "product": "Milch-Quark",
+      "brand": "LECKERMÄULCHEN",
+      "retailer": "Kaufland",
+      "price": 0.66,
+      "priceText": "0,66 €",
+      "unit": "(1 kg = 4.40)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
@@ -475,6 +439,18 @@
       "scope": "Deutschland"
     },
     {
+      "query": "Toast",
+      "product": "Croissant Toast",
+      "brand": "SMASHED",
+      "retailer": "Penny",
+      "price": 2.49,
+      "priceText": "2,49 €",
+      "unit": "(1 kg = 6.55)",
+      "discount": "",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
       "query": "Mehl",
       "product": "Vorratsdose mit Öffnungsfunktion",
       "brand": "MEHLMASTER",
@@ -483,6 +459,18 @@
       "priceText": "5,99 €",
       "unit": "",
       "discount": "7,00 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Zucker",
+      "product": "Brauner Rohrzucker",
+      "brand": "K-CLASSIC",
+      "retailer": "Kaufland",
+      "price": 0.79,
+      "priceText": "0,79 €",
+      "unit": "(1 kg = 1.58)",
+      "discount": "0,16 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -799,42 +787,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Tomaten",
-      "product": "Minipflaumen-tomaten",
-      "brand": "Ohne Marke",
-      "retailer": "Netto Marken-Discount",
-      "price": 1,
-      "priceText": "1,00 €",
-      "unit": "(5.- / kg)",
-      "discount": "0,29 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Tomaten",
-      "product": "Tomatenmark",
-      "brand": "K-CLASSIC",
-      "retailer": "Kaufland",
-      "price": 0.69,
-      "priceText": "0,69 €",
-      "unit": "(1 kg = 3.45)",
-      "discount": "0,20 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Tomaten",
-      "product": "Honigtomaten",
-      "brand": "Ohne Marke",
-      "retailer": "REWE",
-      "price": 3.49,
-      "priceText": "3,49 €",
-      "unit": "(1 kg = 19.39)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Gurken",
       "product": "Gurken",
       "brand": "Ohne Marke",
@@ -860,36 +812,12 @@
     },
     {
       "query": "Gurken",
-      "product": "Bauerngurken",
+      "product": "Minigurken",
       "brand": "Ohne Marke",
-      "retailer": "Lidl",
-      "price": 2.19,
-      "priceText": "2,19 €",
-      "unit": "1 kg = 2.92",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Gurken",
-      "product": "Mini-Gurken",
-      "brand": "Ohne Marke",
-      "retailer": "ALDI Nord",
-      "price": 1.59,
-      "priceText": "1,59 €",
-      "unit": "(kg = 3.18)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Gurken",
-      "product": "Mini Gurken",
-      "brand": "Ohne Marke",
-      "retailer": "Netto mit dem Scottie",
-      "price": 1.79,
-      "priceText": "1,79 €",
-      "unit": "1 kg = 3.58",
+      "retailer": "Kaufland",
+      "price": 2.49,
+      "priceText": "2,49 €",
+      "unit": "(1 kg = 3.32)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
@@ -1015,18 +943,6 @@
       "scope": "Marl"
     },
     {
-      "query": "Bananen",
-      "product": "Frucht & Getreide Apfel Banane mit Zwieback, ab dem 5. Monat",
-      "brand": "Bebivita",
-      "retailer": "dm-drogerie markt",
-      "price": 1.35,
-      "priceText": "1,35 €",
-      "unit": "EUR 5,4 / 1,0 kg",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
       "query": "Äpfel",
       "product": "Rote Äpfel",
       "brand": "Ohne Marke",
@@ -1047,6 +963,30 @@
       "priceText": "1,99 €",
       "unit": "1kg = 1,33",
       "discount": "1,00 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Äpfel",
+      "product": "Granatapfel",
+      "brand": "Ohne Marke",
+      "retailer": "Kaufland",
+      "price": 0.99,
+      "priceText": "0,99 €",
+      "unit": "",
+      "discount": "0,50 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Äpfel",
+      "product": "Tafeläpfel",
+      "brand": "Pink Lady",
+      "retailer": "Kaufland",
+      "price": 2.49,
+      "priceText": "2,49 €",
+      "unit": "(1 kg = 2.77)",
+      "discount": "0,50 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -1087,18 +1027,6 @@
       "scope": "Deutschland"
     },
     {
-      "query": "Äpfel",
-      "product": "Rote Tafeläpfel",
-      "brand": "REWE Regional",
-      "retailer": "REWE",
-      "price": 1.79,
-      "priceText": "1,79 €",
-      "unit": "",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
       "query": "Orangen",
       "product": "Orange",
       "brand": "JÄGERMEISTER",
@@ -1114,7 +1042,7 @@
       "query": "Orangen",
       "product": "Orangen",
       "brand": "EDEKA Herzstücke",
-      "retailer": "E center",
+      "retailer": "EDEKA",
       "price": 2.49,
       "priceText": "2,49 €",
       "unit": "1kg = 1,25",
@@ -1126,7 +1054,7 @@
       "query": "Orangen",
       "product": "Orangen",
       "brand": "EDEKA Herzstücke",
-      "retailer": "EDEKA",
+      "retailer": "E center",
       "price": 2.49,
       "priceText": "2,49 €",
       "unit": "1kg = 1,25",
@@ -1167,6 +1095,18 @@
       "priceText": "2,49 €",
       "unit": "(1.25 / kg)",
       "discount": "0,80 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Orangen",
+      "product": "Orangen",
+      "brand": "EDEKA Bio",
+      "retailer": "EDEKA",
+      "price": 1.79,
+      "priceText": "1,79 €",
+      "unit": "1kg = 1,79",
+      "discount": "0,60 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -1243,6 +1183,18 @@
       "scope": "Marl"
     },
     {
+      "query": "Cola",
+      "product": "Original Taste",
+      "brand": "Coca-Cola",
+      "retailer": "ALDI Nord",
+      "price": 1.29,
+      "priceText": "1,29 €",
+      "unit": "(Liter = 0.65)",
+      "discount": "0,90 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
       "query": "Limonade",
       "product": "Coca-Cola, Coca Cola Zero oder Fanta",
       "brand": "Ohne Marke",
@@ -1304,6 +1256,18 @@
     },
     {
       "query": "Mineralwasser",
+      "product": "Mineralwasser",
+      "brand": "Gerolsteiner",
+      "retailer": "Kaufland",
+      "price": 0.66,
+      "priceText": "0,66 €",
+      "unit": "(1 l = 0.44)",
+      "discount": "0,43 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Mineralwasser",
       "product": "Mineralwasser Lemon",
       "brand": "Rheinfels",
       "retailer": "ALDI Nord",
@@ -1311,18 +1275,6 @@
       "priceText": "0,49 €",
       "unit": "(Liter = 0.65)",
       "discount": "0,10 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Mineralwasser",
-      "product": "Naturelle Mineralwasser",
-      "brand": "Volvic",
-      "retailer": "REWE",
-      "price": 3.9,
-      "priceText": "3,90 €",
-      "unit": "(1 l = 0.65)",
-      "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -1520,6 +1472,18 @@
     },
     {
       "query": "Chips",
+      "product": "Kesselchips",
+      "brand": "funny-frisch",
+      "retailer": "Kaufland",
+      "price": 1.29,
+      "priceText": "1,29 €",
+      "unit": "(1 kg = 8.60 - 12.90)",
+      "discount": "1,20 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Chips",
       "product": "Chipsfrisch",
       "brand": "Funny-Frisch",
       "retailer": "EDEKA",
@@ -1538,18 +1502,6 @@
       "price": 0.88,
       "priceText": "0,88 €",
       "unit": "(1 kg = 5.87)",
-      "discount": "1,11 €",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Chips",
-      "product": "Chipsfrisch",
-      "brand": "funny-frisch",
-      "retailer": "E center",
-      "price": 0.88,
-      "priceText": "0,88 €",
-      "unit": "(1 kg = € 5.87 / € 6.77)",
       "discount": "1,11 €",
       "source": "kaufDA",
       "scope": "Marl"
@@ -1605,11 +1557,11 @@
     {
       "query": "Kekse",
       "product": "Glückskekse",
-      "brand": "LET'S HAVE A PARTY!",
-      "retailer": "Lidl",
+      "brand": "Ohne Marke",
+      "retailer": "ALDI Nord",
       "price": 1.19,
       "priceText": "1,19 €",
-      "unit": "1 kg = 19.83",
+      "unit": "(kg = 16.53)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -1989,6 +1941,54 @@
     {
       "query": "Shampoo",
       "product": "Shampoo",
+      "brand": "Pantene Pro-V",
+      "retailer": "E center",
+      "price": 3.29,
+      "priceText": "3,29 €",
+      "unit": "(1 l = € 10.97)",
+      "discount": "0,66 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Shampoo",
+      "product": "Shampoo",
+      "brand": "Pantene Pro-V",
+      "retailer": "EDEKA",
+      "price": 3.29,
+      "priceText": "3,29 €",
+      "unit": "(1 l = € 10.97)",
+      "discount": "0,66 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Shampoo",
+      "product": "Wahre Schätze Shampoo",
+      "brand": "Garnier",
+      "retailer": "EDEKA",
+      "price": 1.99,
+      "priceText": "1,99 €",
+      "unit": "(1 l = € 7.96)",
+      "discount": "0,50 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Shampoo",
+      "product": "Wahre Schätze Shampoo",
+      "brand": "Garnier",
+      "retailer": "E center",
+      "price": 1.99,
+      "priceText": "1,99 €",
+      "unit": "(1 l = € 7.96)",
+      "discount": "0,50 €",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Shampoo",
+      "product": "Shampoo",
       "brand": "NIVEA",
       "retailer": "Kaufland",
       "price": 2.49,
@@ -2030,42 +2030,6 @@
       "price": 2.95,
       "priceText": "2,95 €",
       "unit": "(1 l = 7.38)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Shampoo",
-      "product": "Shampoo XXL",
-      "brand": "Head & Shoulders",
-      "retailer": "Kaufland",
-      "price": 9.99,
-      "priceText": "9,99 €",
-      "unit": "(1l = 12.49)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Shampoo",
-      "product": "Shampoo",
-      "brand": "SCHAUMA",
-      "retailer": "Kaufland",
-      "price": 1.95,
-      "priceText": "1,95 €",
-      "unit": "(1 l = 4.88)",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Shampoo",
-      "product": "Shampoo",
-      "brand": "Schauma",
-      "retailer": "Kaufland",
-      "price": 1.49,
-      "priceText": "1,49 €",
-      "unit": "(1 l = 3.73 - 5.96)",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -2145,6 +2109,30 @@
     {
       "query": "Duschgel",
       "product": "Duschgel",
+      "brand": "Duschdas",
+      "retailer": "budni",
+      "price": 0.99,
+      "priceText": "0,99 €",
+      "unit": "1 l = 4,40",
+      "discount": "0,80 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Duschgel",
+      "product": "Duschgel",
+      "brand": "Sebamed",
+      "retailer": "budni",
+      "price": 2.49,
+      "priceText": "2,49 €",
+      "unit": "1 l = 12,45",
+      "discount": "0,46 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Duschgel",
+      "product": "Duschgel",
       "brand": "Palmolive",
       "retailer": "E center",
       "price": 0.99,
@@ -2179,14 +2167,14 @@
       "scope": "Deutschland"
     },
     {
-      "query": "Duschgel",
-      "product": "Duschgel",
-      "brand": "Axe",
-      "retailer": "REWE",
-      "price": 2.22,
-      "priceText": "2,22 €",
-      "unit": "(1 l = 8.88)",
-      "discount": "",
+      "query": "Gesichtscreme",
+      "product": "Anti-Falten Experte Gesichtscreme",
+      "brand": "L'Oréal Paris",
+      "retailer": "budni",
+      "price": 3.79,
+      "priceText": "3,79 €",
+      "unit": "1 l = 75,80",
+      "discount": "2,20 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -2311,18 +2299,6 @@
       "scope": "Deutschland"
     },
     {
-      "query": "Honig",
-      "product": "Walnuss-Honig-Brot",
-      "brand": "Ohne Marke",
-      "retailer": "Lidl",
-      "price": 1.99,
-      "priceText": "1,99 €",
-      "unit": "1 kg = 5.24",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
       "query": "Nutella",
       "product": "Plant Based",
       "brand": "Nutella",
@@ -2360,18 +2336,6 @@
     },
     {
       "query": "Nutella",
-      "product": "nutella",
-      "brand": "Ohne Marke",
-      "retailer": "Lidl",
-      "price": 7.49,
-      "priceText": "7,49 €",
-      "unit": "",
-      "discount": "",
-      "source": "kaufDA",
-      "scope": "Marl"
-    },
-    {
-      "query": "Nutella",
       "product": "B-ready",
       "brand": "Nutella",
       "retailer": "Lidl",
@@ -2390,6 +2354,18 @@
       "price": 5.79,
       "priceText": "5,79 €",
       "unit": "1 kg = 7.02",
+      "discount": "",
+      "source": "kaufDA",
+      "scope": "Marl"
+    },
+    {
+      "query": "Nutella",
+      "product": "nutella",
+      "brand": "Ohne Marke",
+      "retailer": "Lidl",
+      "price": 7.49,
+      "priceText": "7,49 €",
+      "unit": "",
       "discount": "",
       "source": "kaufDA",
       "scope": "Marl"
@@ -2624,18 +2600,6 @@
     },
     {
       "query": "Fertiggerichte",
-      "product": "Fertiggerichte",
-      "brand": "iglo",
-      "retailer": "Netto Marken-Discount",
-      "price": 3.99,
-      "priceText": "3,99 €",
-      "unit": "(4.99 – 5.32 / kg)",
-      "discount": "2,40 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Fertiggerichte",
       "product": "Fertiggericht XXL",
       "brand": "IGLO",
       "retailer": "Lidl",
@@ -2667,6 +2631,18 @@
       "priceText": "2,49 €",
       "unit": "1 kg =4.98/5.53",
       "discount": "2,30 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Fertiggerichte",
+      "product": "Fertiggericht Spaghetti",
+      "brand": "Mirácoli",
+      "retailer": "Netto mit dem Scottie",
+      "price": 2.99,
+      "priceText": "2,99 €",
+      "unit": "1kg = 4.90",
+      "discount": "1,50 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -2758,47 +2734,23 @@
       "query": "Pudding",
       "product": "High Protein Pudding",
       "brand": "Ehrmann",
+      "retailer": "Kaufland",
+      "price": 0.88,
+      "priceText": "0,88 €",
+      "unit": "(1 kg = 4.40)",
+      "discount": "0,61 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Pudding",
+      "product": "High Protein Pudding",
+      "brand": "Ehrmann",
       "retailer": "Netto Marken-Discount",
       "price": 1,
       "priceText": "1,00 €",
       "unit": "(5.- / kg)",
       "discount": "0,49 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Pudding",
-      "product": "Original Pudding",
-      "brand": "Dr. Oetker",
-      "retailer": "EDEKA",
-      "price": 0.79,
-      "priceText": "0,79 €",
-      "unit": "",
-      "discount": "0,20 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Pudding",
-      "product": "Original Pudding",
-      "brand": "Dr. Oetker",
-      "retailer": "E center",
-      "price": 0.79,
-      "priceText": "0,79 €",
-      "unit": "",
-      "discount": "0,20 €",
-      "source": "kaufDA",
-      "scope": "Deutschland"
-    },
-    {
-      "query": "Pudding",
-      "product": "Sahnepudding",
-      "brand": "ROMA",
-      "retailer": "Penny",
-      "price": 0.39,
-      "priceText": "0,39 €",
-      "unit": "1 kg = 1.95",
-      "discount": "",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
@@ -2871,6 +2823,18 @@
       "priceText": "1,79 €",
       "unit": "1 kg = 17.90",
       "discount": "0,60 €",
+      "source": "kaufDA",
+      "scope": "Deutschland"
+    },
+    {
+      "query": "Tofu",
+      "product": "Räuchertofu",
+      "brand": "Alnatura, Naturland",
+      "retailer": "budni",
+      "price": 1.49,
+      "priceText": "1,49 €",
+      "unit": "1 kg = 8,51",
+      "discount": "0,20 €",
       "source": "kaufDA",
       "scope": "Deutschland"
     },
